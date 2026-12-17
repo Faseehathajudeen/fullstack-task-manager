@@ -1,384 +1,170 @@
-\# ☀️ Full Stack Task Manager
-
-
+# ☀️ Full Stack Task Manager
 
 A full-stack Task Manager application built to help users organize daily tasks, track progress, and stay productive.
 
+## 🌐 Live Demo
 
+**Live Application:** [http://16.176.206.3](http://16.176.206.3)
 
-\## 🌐 Live Demo
+## 📸 Project Screenshots
 
+### 1. Full Task Manager
 
+![Full Task Manager](screenshots/full-task-manager.png)
 
-\*\*Live Application:\*\* http://16.176.206.3
+### 2. Pending Tasks (To-Do)
 
+![To-Do Tasks](screenshots/todo-tasks.png)
 
+### 3. Completed Tasks
 
-\## 📸 Project Screenshots
+![Completed Tasks](screenshots/completed-tasks.png)
 
+## ✨ Features
 
+- Add new tasks.
+- Delete tasks.
+- Mark tasks as completed or pending.
+- View pending and completed tasks.
+- Track task progress.
+- Store tasks in MongoDB.
+- Retain tasks after refreshing the page.
+- Simple and clean pastel-themed user interface.
 
-\### 1. Full Task Manager
+## 🛠️ Technologies Used
 
+### Frontend
+- React.js
+- JavaScript
+- CSS
+- Axios
 
+### Backend
+- Node.js
+- Express.js
+- REST API
 
-!\[Full Task Manager](screenshots/full-task-manager.png)
+### Database
+- MongoDB
 
+### DevOps & Deployment
+- Docker
+- Docker Hub
+- Nginx
+- AWS EC2
+- Ubuntu Linux
+- Git and GitHub
 
+## 🏗️ Application Architecture
 
-\### 2. Pending Tasks (To-Do)
+The application follows a three-tier architecture:
 
+1. **Frontend:** React.js application served using Nginx.
+2. **Backend:** Node.js and Express.js REST API.
+3. **Database:** MongoDB for storing task information.
 
+Docker containers are used to run the application components, and the application is deployed on an AWS EC2 Ubuntu instance.
 
-!\[To-Do Tasks](screenshots/todo-tasks.png)
-
-
-
-\### 3. Completed Tasks
-
-
-
-!\[Completed Tasks](screenshots/completed-tasks.png)
-
-
-
-\## ✨ Features
-
-
-
-\- Add new tasks.
-
-\- Delete tasks.
-
-\- Mark tasks as completed or pending.
-
-\- View pending and completed tasks.
-
-\- Track task progress.
-
-\- Store tasks in MongoDB.
-
-\- Retain tasks after refreshing the page.
-
-\- Simple and clean pastel-themed user interface.
-
-
-
-\## 🛠️ Technologies Used
-
-
-
-\### Frontend
-
-\- React.js
-
-\- JavaScript
-
-\- CSS
-
-\- Axios
-
-
-
-\### Backend
-
-\- Node.js
-
-\- Express.js
-
-\- REST API
-
-
-
-\### Database
-
-\- MongoDB
-
-
-
-\### DevOps \& Deployment
-
-\- Docker
-
-\- Docker Hub
-
-\- Nginx
-
-\- AWS EC2
-
-\- Ubuntu Linux
-
-\- Git and GitHub
-
-
-
-\## 🏗️ Application Architecture
-
-
-
-The application follows a full-stack architecture:
-
-
-
-1\. React provides the frontend user interface.
-
-2\. Axios sends HTTP requests to the backend.
-
-3\. Node.js and Express handle API requests.
-
-4\. MongoDB stores task information.
-
-5\. Docker containers package the application components.
-
-6\. Nginx serves the frontend and proxies API requests.
-
-7\. AWS EC2 hosts the deployed application.
-
-
-
-\## 📁 Project Structure
-
-
+## 📁 Project Structure
 
 ```text
-
-fullstack-task-manager/
-
+fullstack-app/
 │
-
 ├── backend/
-
 │   ├── models/
-
 │   │   └── task.js
-
 │   ├── routes/
-
-│   │   └── taskRoutes.js
-
 │   ├── Dockerfile
-
-│   ├── package.json
-
-│   └── server.js
-
-│
-
-├── frontend-new/
-
-│   ├── public/
-
-│   ├── src/
-
-│   │   ├── App.js
-
-│   │   ├── App.css
-
-│   │   ├── index.css
-
-│   │   └── index.js
-
-│   ├── Dockerfile
-
-│   ├── nginx.conf
-
+│   ├── server.js
 │   └── package.json
-
 │
-
+├── frontend-new/
+│   ├── public/
+│   ├── src/
+│   ├── Dockerfile
+│   ├── nginx.conf
+│   └── package.json
+│
 ├── screenshots/
-
 │   ├── full-task-manager.png
-
 │   ├── todo-tasks.png
-
 │   └── completed-tasks.png
-
 │
-
 ├── .gitignore
-
 └── README.md
-
 ```
 
+## 💻 Running Locally
 
-
-\## 🚀 Running Locally
-
-
-
-\### Prerequisites
-
-
-
-\- Node.js and npm
-
-\- MongoDB
-
-\- Git
-
-
-
-\### 1. Clone the repository
-
-
+### 1. Clone the Repository
 
 ```bash
-
 git clone https://github.com/Faseehathajudeen/fullstack-task-manager.git
+```
 
+### 2. Navigate to the Project
+
+```bash
 cd fullstack-task-manager
-
 ```
 
-
-
-\### 2. Start the backend
-
-
+### 3. Start the Backend
 
 ```bash
-
 cd backend
-
 npm install
-
-```
-
-
-
-Configure your MongoDB connection using a local `.env` file.
-
-
-
-Then run:
-
-
-
-```bash
-
 npm start
-
 ```
 
-
-
-\### 3. Start the frontend
-
-
+### 4. Start the Frontend
 
 Open another terminal:
 
-
-
 ```bash
-
 cd frontend-new
-
 npm install
-
 npm start
-
 ```
 
+Make sure MongoDB is running and the backend environment variables are configured before starting the backend.
 
+## 🐳 Docker
 
-The frontend runs at:
+The frontend and backend are containerized using Docker.
 
+Docker images are available on Docker Hub:
 
+- **Frontend:** [Docker Hub - Frontend](https://hub.docker.com/r/faseehathajudeen/fullstack-frontend)
+- **Backend:** [Docker Hub - Backend](https://hub.docker.com/r/faseehathajudeen/fullstack-backend)
 
-http://localhost:3000
+## ☁️ AWS Deployment
 
+The application is deployed on an AWS EC2 Ubuntu instance.
 
+Deployment includes:
 
-\## 🐳 Docker
+- AWS EC2 for hosting.
+- Ubuntu Linux as the operating system.
+- Docker for containerization.
+- Nginx for serving the frontend and routing API requests.
+- MongoDB for persistent data storage.
 
+**Live URL:** [http://16.176.206.3](http://16.176.206.3)
 
+## 📚 Learning Outcomes
 
-The project includes separate Dockerfiles for the frontend and backend.
+Through this project, I gained practical experience in:
 
+- Building a full-stack application using React and Node.js.
+- Developing REST APIs using Express.js.
+- Connecting an application to MongoDB.
+- Containerizing applications using Docker.
+- Managing Docker images using Docker Hub.
+- Deploying a full-stack application on AWS EC2.
+- Using Git and GitHub for version control.
 
+## 👩‍💻 Author
 
-\### Docker Hub Images
+**Faseeha Thajudeen**
 
-
-
-\- \*\*Frontend:\*\* `faseehathajudeen/fullstack-frontend`
-
-\- \*\*Backend:\*\* `faseehathajudeen/fullstack-backend`
-
-\- \*\*MongoDB:\*\* `faseehathajudeen/mongodb`
-
-\- \*\*Mongo Express:\*\* `faseehathajudeen/mongo-express`
-
-
-
-\## ☁️ AWS Deployment
-
-
-
-The application was deployed on an AWS EC2 Ubuntu instance using Docker containers.
-
-
-
-Deployment components:
-
-
-
-\- AWS EC2
-
-\- Docker containers
-
-\- MongoDB persistent volume
-
-\- Docker network
-
-\- Nginx reverse proxy
-
-
-
-\## 🎯 Learning Outcomes
-
-
-
-Through this project, I gained practical experience with:
-
-
-
-\- Building a full-stack web application.
-
-\- Developing REST APIs.
-
-\- Connecting React with a Node.js backend.
-
-\- Working with MongoDB.
-
-\- Containerizing applications using Docker.
-
-\- Managing Docker images using Docker Hub.
-
-\- Deploying applications on AWS EC2.
-
-\- Using Git and GitHub for version control.
-
-
-
-\## 👩‍💻 Author
-
-
-
-\*\*Faseeha Thajudeen\*\*
-
-
-
-GitHub: \[Faseehathajudeen](https://github.com/Faseehathajudeen)
-
-
-
-\---
-
-
-
-⭐ If you find this project interesting, feel free to explore the repository!
-
+[GitHub Profile](https://github.com/Faseehathajudeen)
