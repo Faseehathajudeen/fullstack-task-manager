@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+**/build/
+dist/
+**/dist/
+
+# Private keys
+*.pem
+*.key
+
+# Database backups
+*.archive
+*.tar
+*.dump
+*.bak
+
+# Old unused frontend
+/frontend/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
