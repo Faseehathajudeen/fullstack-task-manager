@@ -14,11 +14,37 @@ A full-stack Task Manager application built to help users organize daily tasks, 
 
 
 
-\## 📸 Project Overview
+\## 📸 Project Screenshots
 
 
 
-My Task Manager is a web application that allows users to:
+\### 1. Full Task Manager
+
+
+
+!\[Full Task Manager](screenshots/full-task-manager.png)
+
+
+
+\### 2. Pending Tasks (To-Do)
+
+
+
+!\[To-Do Tasks](screenshots/todo-tasks.png)
+
+
+
+\### 3. Completed Tasks
+
+
+
+!\[Completed Tasks](screenshots/completed-tasks.png)
+
+
+
+\## ✨ Features
+
+
 
 \- Add new tasks.
 
@@ -26,9 +52,15 @@ My Task Manager is a web application that allows users to:
 
 \- Mark tasks as completed or pending.
 
-\- View task progress.
+\- View pending and completed tasks.
 
-\- Save tasks in MongoDB so they remain available after refreshing the page.
+\- Track task progress.
+
+\- Store tasks in MongoDB.
+
+\- Retain tasks after refreshing the page.
+
+\- Simple and clean pastel-themed user interface.
 
 
 
@@ -80,7 +112,7 @@ My Task Manager is a web application that allows users to:
 
 
 
-\## 🏗️ Architecture
+\## 🏗️ Application Architecture
 
 
 
@@ -88,7 +120,7 @@ The application follows a full-stack architecture:
 
 
 
-1\. React frontend provides the user interface.
+1\. React provides the frontend user interface.
 
 2\. Axios sends HTTP requests to the backend.
 
@@ -148,11 +180,25 @@ fullstack-task-manager/
 
 │   ├── Dockerfile
 
-│   └── nginx.conf
+│   ├── nginx.conf
+
+│   └── package.json
 
 │
 
-└── .gitignore
+├── screenshots/
+
+│   ├── full-task-manager.png
+
+│   ├── todo-tasks.png
+
+│   └── completed-tasks.png
+
+│
+
+├── .gitignore
+
+└── README.md
 
 ```
 
@@ -163,6 +209,8 @@ fullstack-task-manager/
 
 
 \### Prerequisites
+
+
 
 \- Node.js and npm
 
@@ -200,7 +248,11 @@ npm install
 
 
 
-Configure the MongoDB connection using your local environment variables, then run:
+Configure your MongoDB connection using a local `.env` file.
+
+
+
+Then run:
 
 
 
@@ -248,17 +300,17 @@ The project includes separate Dockerfiles for the frontend and backend.
 
 
 
-Docker Hub images:
+\### Docker Hub Images
 
 
 
-\- Frontend: `faseehathajudeen/fullstack-frontend`
+\- \*\*Frontend:\*\* `faseehathajudeen/fullstack-frontend`
 
-\- Backend: `faseehathajudeen/fullstack-backend`
+\- \*\*Backend:\*\* `faseehathajudeen/fullstack-backend`
 
-\- MongoDB: `faseehathajudeen/mongodb`
+\- \*\*MongoDB:\*\* `faseehathajudeen/mongodb`
 
-\- Mongo Express: `faseehathajudeen/mongo-express`
+\- \*\*Mongo Express:\*\* `faseehathajudeen/mongo-express`
 
 
 
@@ -271,6 +323,8 @@ The application was deployed on an AWS EC2 Ubuntu instance using Docker containe
 
 
 Deployment components:
+
+
 
 \- AWS EC2
 
@@ -292,11 +346,11 @@ Through this project, I gained practical experience with:
 
 
 
-\- Building a full-stack application.
+\- Building a full-stack web application.
 
 \- Developing REST APIs.
 
-\- Connecting a React frontend to a backend.
+\- Connecting React with a Node.js backend.
 
 \- Working with MongoDB.
 
@@ -319,4 +373,12 @@ Through this project, I gained practical experience with:
 
 
 GitHub: \[Faseehathajudeen](https://github.com/Faseehathajudeen)
+
+
+
+\---
+
+
+
+⭐ If you find this project interesting, feel free to explore the repository!
 
